@@ -4015,7 +4015,7 @@ static char no_cache_IE[] =
 
 #if defined(SUPPORT_RIDOY_PORTAL)
 #define RIDOY_PORTAL_PENDING_FILE "/tmp/ridoy_portal_pending.log"
-#define RIDOY_PORTAL_CLIENTS_FILE "/tmp/ridoy_portal_clients.log"
+#define RIDOY_PORTAL_CLIENTS_FILE "/etc/storage/ridoy_portal_clients.log"
 #define RIDOY_PORTAL_MAX_CLIENTS 64
 
 typedef struct ridoy_portal_record {
