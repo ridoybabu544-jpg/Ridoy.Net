@@ -25,6 +25,7 @@ var $j = jQuery.noConflict();
 
 $j(document).ready(function() {
 	init_itoggle('fw_enable_x', firewall_changed);
+	init_itoggle('ridoy_portal_runtime');
 	init_itoggle('fw_dos_x');
 	init_itoggle('fw_syn_cook');
 	init_itoggle('misc_ping_x');
@@ -283,6 +284,20 @@ function done_validating(action){
                                                 <div style="position: absolute; margin-left: -10000px;">
                                                     <input type="radio" value="1" name="fw_enable_x" id="fw_enable_x_1" onClick="firewall_changed();" <% nvram_match_x("","fw_enable_x", "1", "checked"); %>/><#checkbox_Yes#>
                                                     <input type="radio" value="0" name="fw_enable_x" id="fw_enable_x_0" onClick="firewall_changed();" <% nvram_match_x("","fw_enable_x", "0", "checked"); %>/><#checkbox_No#>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th width="50%">Ridoy.Net Captive Portal</th>
+                                            <td>
+                                                <div class="main_itoggle">
+                                                    <div id="ridoy_portal_runtime_on_of">
+                                                        <input type="checkbox" id="ridoy_portal_runtime_fake" <% nvram_match_x("", "ridoy_portal_runtime", "1", "value=1 checked"); %><% nvram_match_x("", "ridoy_portal_runtime", "0", "value=0"); %>>
+                                                    </div>
+                                                </div>
+                                                <div style="position: absolute; margin-left: -10000px;">
+                                                    <input type="radio" value="1" name="ridoy_portal_runtime" id="ridoy_portal_runtime_1" <% nvram_match_x("", "ridoy_portal_runtime", "1", "checked"); %>/>On
+                                                    <input type="radio" value="0" name="ridoy_portal_runtime" id="ridoy_portal_runtime_0" <% nvram_match_x("", "ridoy_portal_runtime", "0", "checked"); %>/>Off
                                                 </div>
                                             </td>
                                         </tr>
